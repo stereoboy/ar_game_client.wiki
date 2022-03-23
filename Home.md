@@ -37,6 +37,10 @@ $ tree -d -L 1
 * Blog Articles
   * https://www.inducesmile.com/source-code/android/how-to-create-android-opencv-camera-app-and-image-capture/
      * https://github.com/HenryChigbo/OpenCVExample
+  * https://stackoverflow.com/questions/40353706/lacking-privileges-to-access-camera-service-in-android-6-0
+     * https://github.com/mjohn123/Camera2APIM
+* Request app permissions
+  * https://developer.android.com/training/permissions/requesting
 
 ### OpenCV
 * Official Manual (but deprecated)
