@@ -1,3 +1,13 @@
+## Component Description
+| Name    |  Version |
+| --- | --- |
+| Android Studio | 4.2.2 |
+| Android Gradle Plugin | |
+| Gradle | |
+| NDK | |
+| dlib | v19.23 |
+| opencv | |
+
 ## References
 * Official Camera Sample Applications
   * https://github.com/android/camera-samples
