@@ -47,3 +47,6 @@ $ tree -d -L 1
 ### OpenCV
 * Official Manual (but deprecated)
 * https://docs.opencv.org/2.4/doc/tutorials/introduction/android_binary_package/O4A_SDK.html
+
+### Face Detection Feature
+* Face Detection work only on Hardware (Google Pixel 1) not on AVD.
