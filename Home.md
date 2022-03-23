@@ -29,6 +29,8 @@ $ tree -d -L 1
 
 ## References
 ### Camera Handling
+* Legacy Camera Sample Code
+  * https://github.com/googlearchive/android-Camera2Basic
 * Official Camera Sample Applications
   * https://github.com/android/camera-samples
   * https://github.com/android/camera-samples/tree/main/Camera2Basic
