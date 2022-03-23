@@ -8,6 +8,9 @@
 | dlib | v19.23 |
 | opencv | 4.5.5 |
 
+* Android Studio-AGP-Gradle Version reference
+  * https://developer.android.com/studio/releases/gradle-plugin
+
 ## References
 * Official Camera Sample Applications
   * https://github.com/android/camera-samples
