@@ -15,6 +15,7 @@
   * https://en.wikipedia.org/wiki/Pixel_(1st_generation)
 
 ## References
+### Camera Handling
 * Official Camera Sample Applications
   * https://github.com/android/camera-samples
   * https://github.com/android/camera-samples/tree/main/Camera2Basic
@@ -23,3 +24,7 @@
 * Blog Articles
   * https://www.inducesmile.com/source-code/android/how-to-create-android-opencv-camera-app-and-image-capture/
      * https://github.com/HenryChigbo/OpenCVExample
+
+### OpenCV
+* Official Manual (but deprecated)
+* https://docs.opencv.org/2.4/doc/tutorials/introduction/android_binary_package/O4A_SDK.html
