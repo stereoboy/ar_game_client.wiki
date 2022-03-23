@@ -1,4 +1,4 @@
-## Component Description
+## Component and SDK Tool Description
 | Name    |  Version |
 | --- | --- |
 | Android Studio | 4.2.2 |
@@ -10,6 +10,9 @@
 
 * Android Studio-AGP-Gradle Version reference
   * https://developer.android.com/studio/releases/gradle-plugin
+## Target Hardware
+* Pixel 1
+  * https://en.wikipedia.org/wiki/Pixel_(1st_generation)
 
 ## References
 * Official Camera Sample Applications
