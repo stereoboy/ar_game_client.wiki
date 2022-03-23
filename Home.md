@@ -10,6 +10,19 @@
 
 * Android Studio-AGP-Gradle Version reference
   * https://developer.android.com/studio/releases/gradle-plugin
+
+## Build
+* download Opencv 4.5.5 at the top-level
+```
+$ tree -d -L 1
+.
+|-- app
+|-- dlib
+|-- gradle
+|-- opencv-4_5_5-android-sdk
+`-- vision
+
+```
 ## Target Hardware
 * Pixel 1
   * https://en.wikipedia.org/wiki/Pixel_(1st_generation)
